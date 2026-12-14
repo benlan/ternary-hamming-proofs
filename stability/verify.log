@@ -1,0 +1,4 @@
+162 Counter({8: 90, 5: 72, 6: 60, 9: 20, 0: 1})
+F, U, P, A, B, load at zero: 19683 163 162 19683 19683 1
+Exterior histogram: [(1, 38), (14, 36), (15, 144), (16, 372), (17, 1080), (19, 9508), (20, 28188)]
+All 39,366 exterior centers checked.

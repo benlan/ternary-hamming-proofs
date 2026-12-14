@@ -1,0 +1,36 @@
+The ternary covering number K_3(7,3) is twelve
+Verification accompanying Benjamin Langton's review manuscript
+
+The complete, original Lean archive was extracted into a newly created directory.
+All 9,236 payload checksums matched the original manifest. The input contained
+no compiled project modules or verification stamps. The released rebuild.py
+was run unchanged with JOBS=8. Every project module was compiled at trust
+level zero against the newly built dependencies and the standard library.
+On this APFS machine some identical outputs shared storage after compilation:
+the produced bytes and their clone were hashed and matched before replacement.
+No project compilation was skipped. All 9,151 final objects were hashed again.
+
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release) modules 9151 already verified 0 workers 8
+Elapsed seconds 3075 for the Lean build
+Completed audit: 2026-12-01T12:26:24-08:00
+Original archive SHA-256 d6ce03aeaf10e7250682daf9c75414accc14430d3d6ab06f0b1d6a1f0f3ab3d1
+
+Main theorem in lean/IndexTwelve.lean
+'Rare.minimumTwelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+The supporting archives were extracted separately. restore.py reconstructed
+all 9,151 individual original Lean source digests. The source for rebuild.py
+also matched. The integer-certificate replay checked the displayed cover,
+the two preliminary reductions' finite cases, all 46 direct trees and
+150,338 nodes, including 165 two-label contradictions. Among the latter,
+147 have four-target witnesses and 18 have five-target witnesses.
+
+Reproduce the formal verification with Lean 4.36.0 in an empty directory:
+    tar -xJf lean-proof.tar.xz
+    python3 restore.py
+    python3 rebuild.py
+For the compact check, extract certificates.zip and run python3 verify.py.
+
+Ancillary SHA-256 checksums
+9df37ec457ce6705794e68fe79f8fc823b16aa8c644f6f9b9f390822a8b40bf2  lean-proof.tar.xz
+d9dc1dbf9cb694089578098740db8a4010617bb4ee0eaa1424b67c93e200f533  certificates.zip

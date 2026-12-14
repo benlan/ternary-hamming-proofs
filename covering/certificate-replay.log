@@ -1,0 +1,19 @@
+Checking src/verify_upper.py
+Six seed holes: 0011000 0101000 0110000 1001000 1010000 1100000
+Twelve-center nearest-distance distribution: {0: 12, 1: 162, 2: 795, 3: 1218}
+Checking src/examples.py
+Verified both worked branches, all 729 numerical tests, and the four displayed boundary sets.
+Checking multiplicity/organizer/replay.py
+{"distance": 1, "hardWords": 416, "splits": 1, "leaves": 7, "maxDepth": 1, "distinctCertificates": 7}
+{"distance": 2, "hardWords": 392, "splits": 7, "leaves": 149, "maxDepth": 2, "distinctCertificates": 60}
+{"distance": 3, "hardWords": 362, "splits": 11, "leaves": 253, "maxDepth": 2, "distinctCertificates": 129}
+{"distance": 4, "hardWords": 337, "splits": 13, "leaves": 323, "maxDepth": 3, "distinctCertificates": 183}
+{"distance": 5, "hardWords": 313, "splits": 21, "leaves": 614, "maxDepth": 3, "distinctCertificates": 255}
+{"distance": 6, "hardWords": 283, "splits": 12, "leaves": 330, "maxDepth": 3, "distinctCertificates": 123}
+Checking distance/explore/replay.py
+{"rootShapes": 64, "splits": 114, "weightedCuts": 4125, "rootCountingCuts": 38, "maxPrefix": 7, "survivingTerminalsBeforeReverseTest": 2, "distinctListedMixedCovers": 1, "exceptional": [{"big": [0, 364, 368], "small": [167, 169, 234, 563, 565, 666, 702], "reverseHoles": [37, 38, 39, 42, 253, 254, 255, 258, 271, 272, 273, 276, 279]}]}
+Checking src/audit_direct.py
+{"shapes": 46, "nodes": 150338, "colorLeaves": 165, "prices": 75859}
+Checking src/check_parity.py
+Every color conflict has a short witness: {'four': 147, 'five': 18}
+Verified the upper witness, both preparatory case splits, all 46 direct trees and all 165 label conflicts.

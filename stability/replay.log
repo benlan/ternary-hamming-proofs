@@ -1,0 +1,219 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Checking FlagSums
+FlagSums.lean:62:11: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp only [sum, sum_const, Int.mul_zero]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+
+Checking BilateralParity
+'BilateralParity.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BilateralParity.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking BinaryWalsh
+'BinaryWalsh.parseval' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WalshBall
+'BinaryWalsh.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WalshBound
+'BinaryWalsh.someLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryWalsh.spectralSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WalshMoments
+'BinaryWalsh.squareMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryWalsh.uniquePair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WalshRigidity
+WalshRigidity.lean:64:64: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'BinaryWalsh.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WalshSharp
+WalshSharp.lean:94:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+WalshSharp.lean:96:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+'BinaryWalsh.forcedOutside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryWalsh.onlyOptimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BinaryWalsh.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WalshFamilies
+WalshFamilies.lean:22:35: warning: Variable name `l` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _l
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+
+Checking WalshShell
+'BinaryWalsh.mixedStrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WalshAxes
+'BinaryWalsh.axisSidon' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WalshGeneral
+'BinaryWalsh.partitionsGeneral' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking QCube
+'QCube.kerProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking QBall
+QBall.lean:43:27: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+QBall.lean:45:34: warning: This simp argument is unused:
+  eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [entry, gap, Ne.symm eq]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+QBall.lean:92:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'QCube.orthoPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QCube.ballPart' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking QSpectrum
+'QCube.extremal' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking QEnergy
+'QCube.upperEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QCube.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking QRigidity
+'QCube.dictator' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking QCut
+'QCube.extremalPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QCube.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking QFaces
+'QCube.allOptimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QCube.faceLoad' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking Spectral
+Checking Counts
+Checking Projection
+Checking RangeBound
+Checking Rigidity
+Checking Faces6
+Checking StabilitySix
+'Stability.fixedLimit' depends on axioms: [propext, Quot.sound]
+'Stability.scoreFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stability.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stability.heavy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Stability.stabilitySix' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking Overlap
+'PairBound.intersection' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking Defects
+'PairBound.atMostOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking Budget
+'PairBound.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking PairPrinciple
+'PairBound.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SpectralSeven
+Checking CountsSeven
+Checking ProjectionSeven
+Checking RangeBoundSeven
+Checking RigiditySeven
+Checking FacesSeven
+Checking StabilitySeven
+'Seven.relaxationOpen' does not depend on any axioms
+'Seven.heavyOfCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.upgrade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Seven.stabilitySeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SpectralEight
+Checking CountsEight
+Checking ProjectionEight
+Checking RangeBoundEight
+Checking RigidityEight
+Checking FacesEight
+Checking OrderedPairs
+'OrderedPairs.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking InsideFaceEight
+'Eight.countPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking StabilityEight
+'Eight.relaxationOpen' does not depend on any axioms
+'Eight.heavyOfCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eight.upgrade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eight.stabilityEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SpectralNine
+Checking CountsNine
+Checking ProjectionNine
+Checking RangeBoundNine
+Checking RigidityNine
+Checking FacesNine
+Checking Radial
+'Nine.radialSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking Tables
+'Nine.checkWeight' does not depend on any axioms
+'Nine.checkOverlap' does not depend on any axioms
+
+Checking InsideFace
+'Nine.countPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking Moment
+'Incidence.overlapBudget' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SharedHoles
+'Nine.secondMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nine.noLarge' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WeightLayers
+'Nine.dualPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking WeightedBudget
+'Nine.needSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking StabilityNine
+'Nine.relaxationOpen' does not depend on any axioms
+'Nine.heavyOfCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nine.upgrade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nine.stabilityNine' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking Packing
+'Ten.spec' depends on axioms: [propext]
+
+Checking Edits
+Checking StabilityTen
+'Ten.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking Boundary
+'Boundary.sixThroughTen' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking Seed
+'Family.checked' depends on axioms: [propext, Quot.sound]
+
+Checking Supplies
+'Family.exactSupply' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking GeneralEdits
+Checking GeneralLoad
+'Family.exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Family.notFace' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking Threshold
+'Boundary.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Clean replay passed in 103.7 seconds.
